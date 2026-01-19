@@ -1,0 +1,19 @@
+# Training
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+seqeval>=1.2.2
+accelerate>=0.21.0
+sentencepiece>=0.1.99
+
+# API
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
+# File processing
+pymupdf>=1.23.0
+ftfy>=6.1.0
+python-docx>=0.8.11
+Pillow>=10.0.0
+easyocr>=1.7.0

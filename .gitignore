@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Next.js / build
+.next/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+
+# NER model and venv
+NER/cv_ner_model_final/
+NER/*.safetensors
+NER/venv/
+NER/.venv/
+NER/__pycache__/
